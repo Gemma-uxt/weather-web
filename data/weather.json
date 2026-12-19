@@ -1,103 +1,95 @@
 {
-  "updated": "2026-12-18 09:32",
+  "updated": "2026-12-19 09:27",
   "cities": [
     {
       "city": "서울",
-      "updated": "2026-12-18 09:32",
+      "updated": "2026-12-19 09:27",
       "days": [
-        {
-          "date": "2026-12-18",
-          "code": 2,
-          "tmax": 3.5,
-          "tmin": -3.3,
-          "rain": 0.0,
-          "rain_prob": 0
-        },
         {
           "date": "2026-12-19",
           "code": 3,
-          "tmax": 0.5,
-          "tmin": -5.2,
+          "tmax": 0.8,
+          "tmin": -5.0,
           "rain": 0.0,
           "rain_prob": 0
         },
         {
           "date": "2026-12-20",
           "code": 3,
-          "tmax": 4.9,
-          "tmin": -4.3,
+          "tmax": 2.3,
+          "tmin": -7.0,
           "rain": 0.0,
-          "rain_prob": 2
+          "rain_prob": 0
         },
         {
           "date": "2026-12-21",
-          "code": 3,
-          "tmax": 3.4,
-          "tmin": -4.1,
+          "code": 1,
+          "tmax": 4.6,
+          "tmin": -4.8,
           "rain": 0.0,
           "rain_prob": 0
         },
         {
           "date": "2026-12-22",
           "code": 3,
-          "tmax": 6.7,
+          "tmax": 6.3,
           "tmin": -0.2,
           "rain": 0.0,
-          "rain_prob": 0
+          "rain_prob": 2
         },
         {
           "date": "2026-12-23",
           "code": 3,
-          "tmax": 7.6,
-          "tmin": 0.1,
+          "tmax": 8.5,
+          "tmin": 1.3,
           "rain": 0.0,
-          "rain_prob": 0
+          "rain_prob": 2
         },
         {
           "date": "2026-12-24",
-          "code": 3,
-          "tmax": 3.9,
-          "tmin": -1.8,
+          "code": 45,
+          "tmax": 5.7,
+          "tmin": -0.8,
           "rain": 0.0,
-          "rain_prob": 2
+          "rain_prob": 6
+        },
+        {
+          "date": "2026-12-25",
+          "code": 3,
+          "tmax": 3.8,
+          "tmin": -5.5,
+          "rain": 0.0,
+          "rain_prob": 35
         }
       ]
     },
     {
       "city": "마카오",
-      "updated": "2026-12-18 09:32",
+      "updated": "2026-12-19 09:27",
       "days": [
-        {
-          "date": "2026-12-18",
-          "code": 81,
-          "tmax": 19.7,
-          "tmin": 15.8,
-          "rain": 16.4,
-          "rain_prob": 90
-        },
         {
           "date": "2026-12-19",
           "code": 81,
-          "tmax": 15.8,
-          "tmin": 9.7,
-          "rain": 5.3,
-          "rain_prob": 84
+          "tmax": 16.8,
+          "tmin": 9.4,
+          "rain": 13.7,
+          "rain_prob": 100
         },
         {
           "date": "2026-12-20",
           "code": 51,
-          "tmax": 14.4,
-          "tmin": 7.7,
-          "rain": 0.4,
-          "rain_prob": 22
+          "tmax": 13.7,
+          "tmin": 8.2,
+          "rain": 0.1,
+          "rain_prob": 41
         },
         {
           "date": "2026-12-21",
-          "code": 2,
-          "tmax": 14.4,
-          "tmin": 6.6,
+          "code": 3,
+          "tmax": 14.1,
+          "tmin": 7.1,
           "rain": 0.0,
-          "rain_prob": 0
+          "rain_prob": 2
         },
         {
           "date": "2026-12-22",
@@ -105,21 +97,29 @@
           "tmax": 17.6,
           "tmin": 11.7,
           "rain": 0.0,
-          "rain_prob": 4
+          "rain_prob": 6
         },
         {
           "date": "2026-12-23",
           "code": 3,
-          "tmax": 20.2,
-          "tmin": 15.5,
+          "tmax": 21.7,
+          "tmin": 14.5,
           "rain": 0.0,
-          "rain_prob": 14
+          "rain_prob": 10
         },
         {
           "date": "2026-12-24",
-          "code": 3,
-          "tmax": 21.4,
-          "tmin": 16.5,
+          "code": 2,
+          "tmax": 21.8,
+          "tmin": 17.0,
+          "rain": 0.0,
+          "rain_prob": 4
+        },
+        {
+          "date": "2026-12-25",
+          "code": 2,
+          "tmax": 21.2,
+          "tmin": 12.5,
           "rain": 0.0,
           "rain_prob": 8
         }
