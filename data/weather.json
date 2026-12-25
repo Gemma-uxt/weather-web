@@ -1,127 +1,127 @@
 {
-  "updated": "2026-12-24 10:26",
+  "updated": "2026-12-25 10:18",
   "cities": [
     {
       "city": "서울",
-      "updated": "2026-12-24 10:26",
+      "updated": "2026-12-25 10:18",
       "days": [
-        {
-          "date": "2026-12-24",
-          "code": 3,
-          "tmax": 4.6,
-          "tmin": -2.3,
-          "rain": 0.0,
-          "rain_prob": 33
-        },
         {
           "date": "2026-12-25",
           "code": 2,
-          "tmax": 2.3,
-          "tmin": -9.4,
+          "tmax": 0.5,
+          "tmin": -11.4,
           "rain": 0.0,
-          "rain_prob": 2
+          "rain_prob": 0
         },
         {
           "date": "2026-12-26",
           "code": 0,
-          "tmax": -7.7,
-          "tmin": -13.8,
+          "tmax": -7.8,
+          "tmin": -14.5,
           "rain": 0.0,
           "rain_prob": 0
         },
         {
           "date": "2026-12-27",
-          "code": 85,
-          "tmax": 0.3,
-          "tmin": -10.8,
-          "rain": 2.4,
-          "rain_prob": 49
+          "code": 71,
+          "tmax": -1.4,
+          "tmin": -11.1,
+          "rain": 0.3,
+          "rain_prob": 53
         },
         {
           "date": "2026-12-28",
           "code": 3,
-          "tmax": 2.4,
+          "tmax": 3.4,
           "tmin": -5.1,
           "rain": 0.0,
-          "rain_prob": 30
+          "rain_prob": 18
         },
         {
           "date": "2026-12-29",
           "code": 0,
-          "tmax": 1.0,
+          "tmax": 0.7,
+          "tmin": -7.7,
+          "rain": 0.0,
+          "rain_prob": 0
+        },
+        {
+          "date": "2026-12-30",
+          "code": 3,
+          "tmax": 2.6,
           "tmin": -7.6,
           "rain": 0.0,
           "rain_prob": 0
         },
         {
-          "date": "2026-12-30",
-          "code": 2,
-          "tmax": 2.6,
-          "tmin": -6.7,
-          "rain": 0.0,
-          "rain_prob": 0
+          "date": "2026-12-31",
+          "code": 51,
+          "tmax": 3.8,
+          "tmin": -3.1,
+          "rain": 0.6,
+          "rain_prob": 34
         }
       ]
     },
     {
       "city": "마카오",
-      "updated": "2026-12-24 10:26",
+      "updated": "2026-12-25 10:18",
       "days": [
         {
-          "date": "2026-12-24",
-          "code": 53,
-          "tmax": 23.3,
-          "tmin": 15.6,
-          "rain": 0.7,
-          "rain_prob": 4
-        },
-        {
           "date": "2026-12-25",
-          "code": 3,
-          "tmax": 18.2,
-          "tmin": 13.2,
-          "rain": 0.0,
-          "rain_prob": 12
+          "code": 51,
+          "tmax": 18.3,
+          "tmin": 12.9,
+          "rain": 0.1,
+          "rain_prob": 57
         },
         {
           "date": "2026-12-26",
           "code": 3,
-          "tmax": 14.6,
-          "tmin": 9.3,
+          "tmax": 14.4,
+          "tmin": 9.4,
           "rain": 0.0,
           "rain_prob": 0
         },
         {
           "date": "2026-12-27",
           "code": 0,
-          "tmax": 13.6,
-          "tmin": 6.6,
+          "tmax": 13.7,
+          "tmin": 6.5,
           "rain": 0.0,
           "rain_prob": 0
         },
         {
           "date": "2026-12-28",
           "code": 3,
-          "tmax": 16.4,
-          "tmin": 8.1,
+          "tmax": 17.2,
+          "tmin": 8.2,
           "rain": 0.0,
           "rain_prob": 0
         },
         {
           "date": "2026-12-29",
-          "code": 53,
-          "tmax": 18.4,
-          "tmin": 12.3,
-          "rain": 2.7,
+          "code": 3,
+          "tmax": 18.5,
+          "tmin": 13.5,
+          "rain": 0.0,
           "rain_prob": 24
         },
         {
           "date": "2026-12-30",
           "code": 51,
-          "tmax": 20.0,
-          "tmin": 15.5,
-          "rain": 2.1,
-          "rain_prob": 27
+          "tmax": 19.7,
+          "tmin": 15.9,
+          "rain": 0.9,
+          "rain_prob": 24
+        },
+        {
+          "date": "2026-12-31",
+          "code": 51,
+          "tmax": 23.7,
+          "tmin": 17.1,
+          "rain": 0.6,
+          "rain_prob": 8
         }
       ]
     }
